@@ -11,15 +11,17 @@ jobs:
         - name: Test
           run: echo "Testing is done"
   
-    Build: 
+    Build:
+     needs: Test
      runs-on: ubuntu-latest
      steps:
         - name: build
           run: echo "building is done"
 
     Deploy:
-        runs-on: ubuntu-latest
-        steps:
+      needs: Test
+      runs-on: ubuntu-latest
+      steps:
           - name: Deploy
             run: echo "Deploy is done"
   
