@@ -1,0 +1,26 @@
+#workflow
+name: Hello
+on: 
+  workflow_dispatch:
+# jobs : inside the workflow
+
+jobs:
+    Test:
+      runs-on: ubuntu-latest
+      steps:
+        - name: Test
+          run: echo"Testing is done"
+  
+    Build: 
+     runs-on: ubuntu-latest
+     steps:
+        - name: build
+          run: echo"building is done"
+
+    Deploy:
+        runs-on: ubuntu-latest
+        steps:
+          - name: Deploy
+            run: echo"Deploy is done"
+  
+  
