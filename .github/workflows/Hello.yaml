@@ -21,6 +21,6 @@ jobs:
         runs-on: ubuntu-latest
         steps:
           - name: Deploy
-            run: echo" Deploy is done"
+            run: echo "Deploy is done"
   
   
