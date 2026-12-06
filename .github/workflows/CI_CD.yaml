@@ -1,1 +1,23 @@
+name: CI CD pipeline
+on: workflow_dispatch
 
+jobs:
+  job1:
+    name: Test
+    runs-on: ubuntu-latest
+    steps:
+      - name: Testing
+        run: echo "Testing is completed"
+  job2:
+    name: Build
+    runs-on: ubuntu-latest
+    steps:
+      - name: building
+        run: echo "Build is completed"
+  job3:
+    name: Deploy
+    runs-on: ubuntu-latest
+    steps:
+      - name: deploying
+        run: echo "deploying is completed"
+        
