@@ -10,12 +10,14 @@ jobs:
         run: echo "Testing is completed"
   job2:
     name: Build
+    needs: job1
     runs-on: ubuntu-latest
     steps:
       - name: building
         run: echo "Build is completed"
   job3:
     name: Deploy
+    needs: job2
     runs-on: ubuntu-latest
     steps:
       - name: deploying
